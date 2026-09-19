@@ -1667,3 +1667,61 @@ body {
   font-size: 0.9rem;
   line-height: 1.6;
 }
+
+/* ===================== BANNER SALĂ FITNESS (secțiunea Camere) ===================== */
+.fitness-banner {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  background: linear-gradient(135deg, rgba(201,168,76,0.14), rgba(201,168,76,0.05));
+  border: 1px solid rgba(201,168,76,0.4);
+  border-radius: var(--radius);
+  padding: 1rem 1.4rem;
+  margin: 0 auto 2.5rem;
+  max-width: 900px;
+  box-shadow: 0 0 0 1px rgba(201,168,76,0.08), 0 8px 32px rgba(0,0,0,0.35);
+}
+.fitness-banner-icon {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.fitness-banner-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.fitness-banner-text strong {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  line-height: 1.2;
+}
+.fitness-banner-text span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.fitness-banner-tag {
+  flex-shrink: 0;
+  background: var(--gold);
+  color: #0d1117;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .fitness-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1.1rem 1.2rem;
+  }
+  .fitness-banner-text strong { font-size: 1.2rem; }
+}
