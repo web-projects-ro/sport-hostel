@@ -1,0 +1,32 @@
+.cz { padding: 8.5rem 0 5rem; }
+.cz .container { max-width: 900px; }
+.cz h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-bottom: 1rem; }
+.cz h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 3rem 0 1rem; scroll-margin-top: 6rem; }
+.cz p { color: var(--text-secondary); }
+.cz .cz-lead { font-size: 1.1rem; }
+.cz .cz-crumb, .cz .cz-note { font-size: 0.85rem; color: var(--text-muted); }
+.cz-crumb { margin-bottom: 1.5rem; }
+.cz-note { margin-top: 0.75rem; }
+.cz-link { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.cz-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.75rem; }
+.cz table { width: 100%; border-collapse: collapse; }
+.cz th, .cz td { text-align: left; vertical-align: top; padding: 0.8rem 0.5rem; border-bottom: 1px solid var(--border); color: var(--text-secondary); }
+.cz th { color: var(--text-primary); font-weight: 600; width: 38%; }
+.cz thead th { color: var(--gold); font-size: 0.85rem; }
+.cz-rooms { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.cz-room { background: var(--bg-card); border-radius: var(--radius); overflow: hidden; }
+.cz-room img { width: 100%; height: 220px; }
+.cz-room div { padding: 1.1rem 1.25rem 1.25rem; }
+.cz-room p { font-size: 0.95rem; margin: 0.25rem 0 0.5rem; }
+.cz-room strong { color: var(--gold-light); }
+.cz-list { list-style: disc; padding-left: 1.25rem; columns: 2; column-gap: 2.5rem; color: var(--text-secondary); }
+.cz-list li { margin-bottom: 0.5rem; break-inside: avoid; }
+.cz blockquote { background: var(--bg-card); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin-bottom: 1rem; color: var(--text-secondary); }
+.cz cite { display: block; margin-top: 0.5rem; font-style: normal; font-size: 0.85rem; color: var(--text-muted); }
+.cz .faq-list { max-width: none; }
+@media (max-width: 640px) {
+  .cz { padding: 7rem 0 6rem; }
+  .cz-actions .btn { width: 100%; justify-content: center; }
+  .cz-rooms { grid-template-columns: 1fr; }
+  .cz-list { columns: 1; }
+}
